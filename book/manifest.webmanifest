@@ -1,0 +1,29 @@
+{
+ "id": "/meeting/book/",
+ "name": "จองห้องประชุม",
+ "short_name": "จองห้องประชุม",
+ "lang": "th",
+ "start_url": "./?go=1",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#5B4789",
+ "theme_color": "#5B4789",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

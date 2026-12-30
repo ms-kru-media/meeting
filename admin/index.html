@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ผู้ดูแลห้องประชุม · MSKRU</title><meta name="theme-color" content="#2A1C44"><meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="ผู้ดูแลห้องประชุม">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;background:#2A1C44;color:#fff;font:17px/1.7 "Noto Sans Thai",Tahoma,sans-serif;display:flex;justify-content:center}main{width:100%;max-width:460px;padding:48px 24px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column}.logo{width:104px;height:104px;border-radius:24px;display:block;margin:0 auto 20px;border:1px solid #ffffff40}h1{font-size:28px;line-height:1.4;margin:0;text-align:center}.sub{text-align:center;margin:4px 0 32px;color:#e3daf0}a.btn,button{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;border-radius:14px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}.main{background:#fff;color:#2A1C44;font-size:20px;border:0}.second{background:none;color:#fff;border:1.5px solid #ffffff80;margin-top:12px}.panel{background:#fff;color:#2A1C44;border-radius:18px;padding:20px 22px;margin-top:18px}.panel h2{font-size:18px;margin:0 0 6px}.panel ol{margin:0;padding-left:22px}.panel li{margin:6px 0}.panel p{margin:10px 0 0;font-size:15px;color:#5b5068}.panel .main{background:#5B4789;color:#fff;margin-top:12px}footer{margin-top:auto;padding-top:36px;text-align:center;font-size:14px;color:#d6cae8}[hidden]{display:none!important}:focus-visible{outline:3px solid #D9B25F;outline-offset:3px}</style></head><body><main>
+<img class="logo" src="icon-192.png" alt=""><h1>ผู้ดูแลห้องประชุม</h1><p class="sub">เฉพาะบัญชีผู้ดูแลที่ได้รับสิทธิ์</p>
+<a class="btn main" id="open" href="https://script.google.com/a/macros/kru.ac.th/s/AKfycbx8RiGAlVoOXAz-4pHPOOATd6bI00rYrcQYOaWvWtCVbuBCEPxqwT1RX0wikko15iz4Fg/exec?admin=1">เข้าหน้าผู้ดูแล</a>
+<button class="second" id="install" type="button" aria-expanded="false" aria-controls="panel">ติดตั้งบนหน้าจอมือถือ</button>
+<section class="panel" id="panel" hidden>
+<div id="ios" hidden><h2>iPhone / iPad</h2><ol><li>เปิดหน้านี้ใน Safari</li><li>แตะปุ่ม <b>แชร์</b> (สี่เหลี่ยมมีลูกศรขึ้น)</li><li>เลือก <b>เพิ่มไปยังหน้าจอโฮม</b></li><li>ถ้ามีตัวเลือก “เปิดเป็นเว็บแอป” ให้<b>ปิด</b> จะได้ใช้บัญชีที่ล็อกอินไว้ใน Safari</li><li>แตะ <b>เพิ่ม</b></li></ol></div>
+<div id="android" hidden><h2>Android</h2><button class="main" id="native" type="button" hidden>ติดตั้งตอนนี้</button><ol><li>เปิดหน้านี้ใน Chrome</li><li>แตะเมนู <b>⋮</b> มุมขวาบน</li><li>เลือก <b>เพิ่มลงในหน้าจอหลัก</b> หรือ <b>ติดตั้งแอป</b></li></ol><p id="done" hidden>ติดตั้งแล้ว เปิดจากไอคอนบนหน้าจอได้เลย</p></div>
+<div id="line" hidden><h2>เปิดในเบราว์เซอร์ก่อน</h2><p>ติดตั้งจากใน LINE ไม่ได้ แตะปุ่มนี้เพื่อเปิดใน Safari หรือ Chrome</p><a class="btn main" id="external" href="#">เปิดในเบราว์เซอร์</a></div>
+<div id="pc" hidden><h2>ใช้บนคอมพิวเตอร์</h2><p>กดปุ่มด้านบนเพื่อเข้าใช้ หรือเปิดหน้านี้บนมือถือเพื่อติดตั้ง</p></div>
+<p>ถ้ามีไอคอนเดิมที่เป็นตัวอักษร ให้ลบออกก่อน</p></section>
+<footer>พัฒนาและดูแล By Birddrum BD19</footer></main><script>const TARGET="https://script.google.com/a/macros/kru.ac.th/s/AKfycbx8RiGAlVoOXAz-4pHPOOATd6bI00rYrcQYOaWvWtCVbuBCEPxqwT1RX0wikko15iz4Fg/exec?admin=1",q=new URLSearchParams(location.search),$=i=>document.getElementById(i),ua=navigator.userAgent;
+const ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),android=/Android/.test(ua),line=/ Line\//i.test(ua);
+const fromIcon=q.has('go')||navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+let visited=false;try{visited=sessionStorage.getItem('went')==='1'}catch(e){}
+if(fromIcon&&!visited){try{sessionStorage.setItem('went','1')}catch(e){}location.replace(TARGET)}
+if(fromIcon)$('install').hidden=true;
+let prompt=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();prompt=e;$('native').hidden=false});
+addEventListener('appinstalled',()=>{$('native').hidden=true;$('done').hidden=false});
+$('native').onclick=async()=>{if(!prompt)return;prompt.prompt();await prompt.userChoice;prompt=null;$('native').hidden=true};
+function show(){
+ $('panel').hidden=false;$('install').setAttribute('aria-expanded','true');
+ if(line){$('line').hidden=false;const u=new URL(location.href);u.searchParams.set('openExternalBrowser','1');u.searchParams.set('install','1');$('external').href=u;return}
+ $(ios?'ios':android?'android':'pc').hidden=false;
+ // ให้ไอคอนที่เพิ่มจากหน้านี้พาไประบบทันที
+ if(ios||android)history.replaceState(null,'','?go=1');
+}
+$('install').onclick=show;if(q.has('install')&&!fromIcon)show();</script></body></html>
